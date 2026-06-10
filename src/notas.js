@@ -26,7 +26,6 @@ export function gerarMediaDeNotas(listaFilmes){
         }
     }
 
-
         //listaFilmes.forEach((element) =>{
          // if(element.nota !==null){
         //notasAcumuladas = notasAcumuladas + element.nota
