@@ -4,13 +4,13 @@ export function gerarMediaDeNotas(listaFilmes){
     if(listaFilmes == null){
         return 'Não foi possível calcular a média pois a lista está nula'
     }
-    
+
     if(listaFilmes.length === 0){
         return 'Não foi possível calcular a média.'
     }
     
 
-  //  listaFilmes.forEach(element => {
+  //  listaFilmes.forEach((element) => {
   //      if(element == null){
   //          listaFilmes.pop(element)
   //      }
@@ -27,7 +27,7 @@ export function gerarMediaDeNotas(listaFilmes){
     }
 
 
-        //listaFilmes.forEach(element =>{
+        //listaFilmes.forEach((element) =>{
          // if(element.nota !==null){
         //notasAcumuladas = notasAcumuladas + element.nota
         //notaValidas++
