@@ -38,3 +38,16 @@ export function gerarMediaDeNotas(listaFilmes){
     return notasAcumuladas / notasValidas
 }
 
+export const verificarQuantidaDeNotas = (notaPesquisada, listaDeNotas) => {
+   
+    let quantidadeNotasEncontradas = 0
+
+    listaDeNotas.forEach((elemento)=>{
+        if(elemento.nota === notaPesquisada){
+            quantidadeNotasEncontradas++
+        }
+    })
+
+    return quantidadeNotasEncontradas
+}
+
